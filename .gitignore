@@ -1,0 +1,13 @@
+# Office temporary/lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+*.tmp
+
+# Power BI backup/temp files
+*.pbix.bak
+
+# OS / Editor artifacts
+Thumbs.db
+desktop.ini
+.DS_Store
